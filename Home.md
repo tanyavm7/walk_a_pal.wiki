@@ -17,18 +17,25 @@ are to have their own screenshot and subsection explaining them in
 detail.
 
 ### Welcome Screen
+<img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/welcome.png" width = 300>
 
 ### Sign-in/Sign-Up Screen
+<img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/signup.png" width = 300>
+
+
+<img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/signin.png" width = 300>
 
 ### Select Pet Screen
+<img src = "" width = 300>
 
 ### Homepage Screen
+<img src = "" width = 300>
 
 ### Pedometer Screen
+<img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/pedometer.png" width = 300>
 
 ### Shop Screen 
-
-
+<img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/shop.png" width = 300>
 
 
 ## Requirements to Contribute to Walkapal:
