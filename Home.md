@@ -19,14 +19,32 @@ detail.
 ### Welcome Screen
 <img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/welcome.png" width = 300>
 
+When the user first opens the app, they are presented with a welcome screen, in which they can click the Walkapal logo 
+to be brought to the sign-in/sign-up screen. 
+
+
 ### Sign-in/Sign-Up Screen
 <img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/signup.png" width = 300>
-
-
 <img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/signin.png" width = 300>
+
+Frontend:
+ 
+The user is first presented with the sign-up screen, where they can enter their email and create a password. 
+If they already have an account, they can click sign-in button to be brought to the sign-in screen, in which
+they similarly enter their email and password. They can also reset their password, which sends an email to the user
+to reset it. 
+
+Backend:
+
+On the sign-in and sign-up screens, the Firebase sign in blocks add the user's email and password to the database.  
 
 ### Select Pet Screen
 <img src = "" width = 300>
+
+This screen is only accessed for new users. It allows the user to choose between 4 different pets of their choice.
+Upon selecting their pet, the user is brought to the home screen. 
+
+
 
 ### Homepage Screen
 <img src = "" width = 300>
