@@ -50,14 +50,36 @@ to proceed to the homescreen.
 ### Homepage Screen
 <img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/homeScreen.png" width = 300>
 
-This is the homescreen for Walkapal! From here, users can access all other features on the app via buttons, including the shops, pedometer, and water intake screens! Here, users can view their pet and most recent decorations, toys, apparel, and tricks they have bought. The current coins can be viewed at the top right, and the user also has the option to log out from here if they choose.
+#### Frontend: 
+This is the home screen for Walkapal! From here, users can access all other features on the app via buttons, including the shops, pedometer, and water intake screens! Here, users can view their pet and most recent decorations, toys, apparel, and tricks they have bought. The current coins can be viewed at the top right, and the user also has the option to log out from here if they choose.
+
+#### Blocks and Supporting Backend: 
+
 
 ### Pedometer Screen
 <img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/pedometer.png" width = 300>
 
+#### Frontend: 
+The pedometer screen allows users to 
+#### Blocks and Supporting Backend: 
+
 ### Shop Screen 
 <img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/shop.png" width = 300>
 
+#### Frontend: 
+
+#### Blocks and Supporting Backend: 
+
+
+#### Frontend: 
+
+#### Blocks and Supporting Backend: 
+#### Frontend: 
+
+#### Blocks and Supporting Backend: 
+#### Frontend: 
+
+#### Blocks and Supporting Backend: 
 
 ## Requirements to Contribute to Walkapal:
 
