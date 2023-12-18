@@ -22,32 +22,35 @@ detail.
 When the user first opens the app, they are presented with a welcome screen, in which they can click the Walkapal logo 
 to be brought to the sign-in/sign-up screen. 
 
-
 ### Sign-in/Sign-Up Screen
 <img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/signup.png" width = 300>
 <img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/signin.png" width = 300>
 
-Frontend:
+#### Frontend:
  
 The user is first presented with the sign-up screen, where they can enter their email and create a password. 
-If they already have an account, they can click sign-in button to be brought to the sign-in screen, in which
-they similarly enter their email and password. They can also reset their password, which sends an email to the user
-to reset it. 
+The user receives a notification saying to check their email for a confirmation email. Once they have confirmed 
+their email, they can sign-in on the sign-in screen as a normal user. If they already have an account, they can 
+click sign-in button to be brought to the sign-in screen, in which they simply enter their email and password. 
+They can also reset their password, which sends an email to the user to reset it. 
 
-Backend:
+#### Blocks and Supporting Backend:
 
-On the sign-in and sign-up screens, the Firebase sign in blocks add the user's email and password to the database.  
+On the sign-in and sign-up screens, the Firebase sign in blocks add the user's email and password to the database. 
+ 
 
 ### Select Pet Screen
-<img src = "" width = 300>
+<img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/choosePetScreen.png" width = 300>
 
-This screen is only accessed for new users. It allows the user to choose between 4 different pets of their choice.
-Upon selecting their pet, the user is brought to the home screen. 
-
-
+This screen is only accessed for new users upon first signing up and successively signing in to the application. 
+It allows the user to choose between 4 different pets of their choice, which the user can toggle by selecting each
+of the 4 corresponding buttons. Once the user is happy with their pet selection, they select the 'Confirm!' button
+to proceed to the homescreen. 
 
 ### Homepage Screen
-<img src = "" width = 300>
+<img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/homeScreen.png" width = 300>
+
+This is the homescreen for Walkapal! From here, users can access all other features on the app via buttons, including the shops, pedometer, and water intake screens! Here, users can view their pet and most recent decorations, toys, apparel, and tricks they have bought. The current coins can be viewed at the top right, and the user also has the option to log out from here if they choose.
 
 ### Pedometer Screen
 <img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/pedometer.png" width = 300>
