@@ -107,14 +107,17 @@ The shop screen includes all things the user can buy for their pet. There are 4 
 
 ##### Shop Open and Click Items:
 <img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/backgroundShopclickBlocks.png" width = 300>
+
 When'backgroundShop' open simply sets the selected button to green, and the other shop category buttons to red to indicate which part of the shop has been selected.  'shopImageItem1' block indicates an item in the shop being clicked on. When this happens, the 'currentSelection' variable is set to the specific field name of that shop item, in this case 'bg1' for the first background. We have a conditional checking if that selected cloud variable data field is already false, we call the populateBuyBox function, passing in the picture, name of item, and cost of item. Otherwise, if the path is true, we call the populatePurchasedBox with the same parameters.  This is done with each item in the shop, so note that there are 4 other blocks similar to this for this shop screen, the only thing being different is the name of the 'currentSelection' variable being set and the parameters to match the specific selected item. Note that the string being joined '/backgrounds/...' changes depending on the shop screen selected, so hats would be '/hats/...' etc. 
 
 ##### Shop Nav blocks
 <img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/backgroundShopNavBlocks.png" width = 300>
+
 Each shop contains these blocks for navigating/switching to each screen depending on which button is pressed. When the user makes a purchase, there is a 'home' button they can navigate to which takes them back to the profile screen upon clicking. 
 
 ##### buyButton Block
 <img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/backgroundbuyButtonBlock.png" width = 300>
+
 This sets the BuyGroup to visible, which is the white box identifying if the purchase was successful or not.  This is checked in an 'if' conditional, checking to see if the cloud variable path with user coins is greater than or equal to the selected item's cost.  If so, this means the user has enough coins to buy the item. If so, we reset all the shop items in this shop category to false, and set the background at that selected item's cloud variable field path to true, indicating a successful purchase.  We also change the coin field path to take away the coins it took to buy that item.  We also set the corresponding fields in the BuyGroup to indicate a successful purchase, and update the coinAmountLabel to the new current amount of coins the user has.  If the user does not have enough coins to make this purchase, we set the corresponding fields in BuyGroup to indicate an unsuccessful purchase.  
 
 ##### populateBuyBox and populatePurchasedBox Functions: 
@@ -132,6 +135,7 @@ The water intake screen allows users to track their water intake by toggling the
 
 #### Blocks and Supporting Backend: 
 <img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/waterBlocks.png" width = 300>
+
 When the water screen opens, it displays the number of cups from the database. If '-' button is clicked, it checks to make sure they aren't already at 0, as this would make it negative. I then adds to the cloud variable and updates the text. If they hit plus, add 1 to the cloud variable, and change the label, if it now equals 5, set the water variable back to 0, hide the label and buttons, and instead display group 5, which is a message congratulating the user saying the amount of coins they earned. It then adds 5 to the coins.  Then, it waits 3 seconds (leaving the congrats message up for five seconds) before making that group invisible again and bringing back the cup number and plus/minus buttons.
 
 ## Requirements to Contribute to Walkapal:
