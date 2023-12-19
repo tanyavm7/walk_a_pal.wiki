@@ -70,8 +70,7 @@ setToys utilizes all 4 images of the toys uploaded directly on the profile scree
 
 Note that not all blocks are visible in this screen for setting each picture, but the rest of this block utilizes the same logic 4 times. It starts by figuring out which puppy they picked when they first signed up, then checks to see if the user owns a hat, by checking the true/fase field in the database. Note that the hats work like the backgrounds in that only one can be true at a time (true meaning the user has bought the item). If the pet2 variable is true and hats/brown is true, then the pet picture on the profile screen is set to the picture of dog two in the brown hat.  If pet2 variable is true and hats/blue is true, then the pet picture on the profile screen is set to the picture of dog two in the blue hat. If you go through all of the hat variables and none of them were true, then you just set the picture to the dog. In other words, if pet2 was true, but all four hat variables were false, then you just use the picture of the dog two with no hat. 
 ##### Profile Screen Opening: 
-<img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/profilepicsetupblocks.png
-" width = 300>
+<img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/profilepicsetupblocks.png" width = 300>
 
 When the profile screen opens, the three functions described above are called (setBackground, setToys, setPic) to set up all of the pictures. Speak is also handled in this block, as there is only one trick in the shop. The speak button on the profile screen is not visible, but if the speak variable becomes true, it is made visible. 
 
@@ -124,8 +123,7 @@ Each shop contains these blocks for navigating/switching to each screen dependin
 This sets the BuyGroup to visible, which is the white box identifying if the purchase was successful or not.  This is checked in an 'if' conditional, checking to see if the cloud variable path with user coins is greater than or equal to the selected item's cost.  If so, this means the user has enough coins to buy the item. If so, we reset all the shop items in this shop category to false, and set the background at that selected item's cloud variable field path to true, indicating a successful purchase.  We also change the coin field path to take away the coins it took to buy that item.  We also set the corresponding fields in the BuyGroup to indicate a successful purchase, and update the coinAmountLabel to the new current amount of coins the user has.  If the user does not have enough coins to make this purchase, we set the corresponding fields in BuyGroup to indicate an unsuccessful purchase.  
 
 ##### populateBuyBox and populatePurchasedBox Functions: 
-<img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/backgroundFunctionsBlocks.png
-" width = 300>
+<img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/backgroundFunctionsBlocks.png" width = 300>
 The populateBuyBox function sets all correlated visible fields for the selected item to true. This makes a BuyBox appear for indicating whether 
 a successful purchase has been made or not.  The populatePurchasedBox does similar, setting all correlated visible fields for the selected item to true as well. With purchasedBox, it's intent is to make a box appear with information saying that the specified item has been already purchased.  Note that this feature was not implemented yet as it is not part of the minimum viable product, and would be an additional feature to add down the road given more time.  
 
