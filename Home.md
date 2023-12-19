@@ -16,6 +16,12 @@ any)), and any external web APIs that the app uses;
 are to have their own screenshot and subsection explaining them in
 detail.
 
+## FullStack Diagram 
+<img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/fullstackDiagramWalkapal.drawio.png" width = 300>
+
+The above figure displays the full-stack diagram for Walkapal, displaying all connections between frontend UI elements as well as the connections to the backend Firebase database.  
+
+
 ### Welcome Screen
 <img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/welcome.png" width = 300>
 
