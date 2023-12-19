@@ -6,16 +6,6 @@ Walkapal is an all-inclusive fitness and gaming-incentivized app. Walkapal makes
 ## Who is Walkapal for? 
 Walkapal is for kids and adults of all ages who are interested in fitness. It is especially for those who want to start working out, but have trouble getting motivated to get out the door! Walkapal solves this problem by offering incentives to walking by allowing users to care for and buy their pet new items and customize their experience. 
 
-## How does it work?
-(will add step by step pictures of each page of the app and how it all works on frontend) 
-A full-stack diagram showing interactions among front end(s), backend
-(including at least authentication and database, and cloud functions (if
-any)), and any external web APIs that the app uses;
-○ The database schema;
-○ Screenshots of app screens and their supporting blocks. Complex blocks
-are to have their own screenshot and subsection explaining them in
-detail.
-
 ## FullStack Diagram:
 <img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/fullstackDiagramWalkapal.drawio.png" width = 1000>
 
