@@ -31,11 +31,13 @@ to be brought to the sign-in/sign-up screen.
 The user is first presented with the sign-up screen, where they can enter their email and create a password in the corresponding text boxes. They can click the 'Enter' button to confirm this, and they will receive a notification saying to check their email for a confirmation email. Once they have confirmed their email, they can sign-in on the sign-in screen as a normal user. From this screen they can also return to the sign-in screen by clicking the 'Already have an account? Sign in!' button.  If they do already have an account, they can click sign-in button to be brought to the sign-in screen, in which they simply enter their email and password in the corresponding text labels, clicking the 'Enter' button to be brought to the homescreen if their information is confirmed. They can also reset their password with the 'Reset Password' button, which sends an email to the user to reset it. 
 
 #### Blocks and Supporting Backend:
-
+##### Sign-up Screen:
 <img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/signupBlocks.png" width = 300>
-On the sign-up screen, the user's password is compared to their confirm password inputs to ensure they match. The user's sign-up information is initialized in the firebase with an associated email and password.  
 
+On the sign-up screen, the user's password is compared to their confirm password inputs to ensure they match. The user's sign-up information is initialized in the firebase with an associated email and password.  
+##### Sign-in Screen:
 <img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/signinBlocks.png" width = 300>
+
 On the sign-in screen, the user's sign-in information is confirmed in the firebase with an associated email and password, ensuring the email is verified.  The 'Reset Password' button calls the 'firebase reset password' block which sends a password reset link to the user's email. 
 Note that this screen also initializes email and password variables. 
 
@@ -47,6 +49,7 @@ This screen is only accessed for new users upon first signing up and successivel
 
 #### Blocks and Supporting Backend:
 <img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/choosePetBlocks.png" width = 300>
+
 These blocks initialize the dog variable as 1, so if they never end up looking through the dogs and just hit the confirm button, then they get dog 1. If the user clicks on dog 1, it sets the dog variable to 1, if they click on dog 2 set the dog variable to 2, if they click on dog 3 set the dog variable to 3, etc. The purpose of this is to ensure that the last button they click on will be the number of the dog variable. 
 
 ### Homepage/Profile Screen
@@ -80,12 +83,14 @@ The user can also select the 'Back' button to return to the home screen.
 #### Blocks and Supporting Backend: 
 ##### Start Button, End Button, Pedometer Open, and Variable Initialization
 <img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/pedometerstartendBlocks.png" width = 300>
+
 Note that we had to implement a mutex here because the accelerometer changes condition happens constantly throughout the walk, leading to numerous simultaneous calls of the code in the when statement. This will be described in further detail below. The start is simple: When you click the start button, make it not visible, make group 6 visible which are the decoration pictures of a runner, make the 'end walk' button visible, change the text to tell the user they started the walk, set the app variable 'track' to true (this is the variable that we use to keep track of when the user is on a walk so it stays true until end button is clicked), and then set up our lock control and accelerometer. 
 The opposite occurs for end button: Make the start button visible again, turn off group 6 visibility, change the text to tell user's walk is done, and make the track variable false.
 When the pedometer screen opens, just change the text box to display the current coin count.
 
 ##### Accelerometer
 <img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/pedometeraccelerometerblocks.png" width = 300>
+
 When the accelerometer changes, first check if track is true (meaning the user is actively tracking a walk). Next, check if the lock variable is unlocked. Note that the lock control just makes sure users only get coins every 120 seconds they walk. If there was no lock variable, then the accelerometer block would get called every second, resulting in users getting too many coins.
 If the lock is unlocked, then we check which direction (x, y, or z-axis) the user is walking the fastest in. For example, the first if statement is y is less than x and z is less than x. In other words, if they are going fastest in the x direction, then set the score variable equal to that speed. This logic repeats to see if they are going fastest in the y or z axis. We then check to make sure they are not going faster than 3 m/s, because that is over 6 mph. This ensures that user's aren't cheating by using a bike, car, or other transportation. If they are not going faster than 3 m/s, then it adds their speed to the coins variable. The corresponding label is updated so they can see their new coin value. Note that the lock control works as it looks, as long as track is true (so again they are actively walking), wait 120 seconds, unlock the lock variable, give it one second, and then relock it. 
 
