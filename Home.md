@@ -58,18 +58,21 @@ These blocks initialize the dog variable as 1, so if they never end up looking t
 #### Frontend: 
 This is the home screen for Walkapal! From here, users can access all other features on the app via buttons, including the shops ('Shop'), pedometer ('Click to start workout!'), and water intake ('Water Intake') screens! Here, users can view their pet and most recent decorations, toys, apparel, and tricks they have bought. The current coins can be viewed at the top right, and the user also has the option to log out ('Log out!') from here if they choose.
 
-#### Blocks and Supporting Backend: 
+#### Blocks and Supporting Backend:
+
+##### setBackground and setToys Functions: 
 <img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/profilebackgroundblocks.png" width = 300>
+
+The setBackground function is comprised of 4 if statements for each of the four corresponding background variables. Only one can be true at a time given the way the shop works. If B1 is true,  meaning the user bought the beach background, then the background of the profile screen is set to the beach picture. This is repeated for all of the other background variables. If none of them are true, nothing happens, so the background will just stay the plain blue color.
+setToys utilizes all 4 images of the toys uploaded directly on the profile screen but set as not visible. This function checks each toy variable, and if one is true, the corresponding picture is made true. Note that with this function unlike the backgrounds and hats, all of them can be true at the same time, meaning the user can buy multiple toys and see them all be visible. 
+##### setPic Function:
 <img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/profileSetPicsBlock.png" width = 300>
+
+Note that not all blocks are visible in this screen for setting each picture, but the rest of this block utilizes the same logic 4 times. It starts by figuring out which puppy they picked when they first signed up, then checks to see if the user owns a hat, by checking the true/fase field in the database. Note that the hats work like the backgrounds in that only one can be true at a time (true meaning the user has bought the item). If the pet2 variable is true and hats/brown is true, then the pet picture on the profile screen is set to the picture of dog two in the brown hat.  If pet2 variable is true and hats/blue is true, then the pet picture on the profile screen is set to the picture of dog two in the blue hat. If you go through all of the hat variables and none of them were true, then you just set the picture to the dog. In other words, if pet2 was true, but all four hat variables were false, then you just use the picture of the dog two with no hat. 
+##### Profile Screen Opening: 
 <img src = "https://github.com/tanyavm7/walk_a_pal/blob/main/Walkapal%20Assets/profilepicsetupblocks.png
 " width = 300>
-##### setBackground function
-The setBackground function is comprised of 4 if statements for each of the four corresponding background variables. Only one can be true at a time given the way the shop works. If B1 is true,  meaning the user bought the beach background, then the background of the profile screen is set to the beach picture. This is repeated for all of the other background variables. If none of them are true, nothing happens, so the background will just stay the plain blue color.
-##### setToys function
-setToys utilizes all 4 images of the toys uploaded directly on the profile screen but set as not visible. This function checks each toy variable, and if one is true, the corresponding picture is made true. Note that with this function unlike the backgrounds and hats, all of them can be true at the same time, meaning the user can buy multiple toys and see them all be visible. 
-##### setPic function
-Note that not all blocks are visible in this screen for setting each picture, but the rest of this block utilizes the same logic 4 times. It starts by figuring out which puppy they picked when they first signed up, then checks to see if the user owns a hat, by checking the true/fase field in the database. Note that the hats work like the backgrounds in that only one can be true at a time (true meaning the user has bought the item). If the pet2 variable is true and hats/brown is true, then the pet picture on the profile screen is set to the picture of dog two in the brown hat.  If pet2 variable is true and hats/blue is true, then the pet picture on the profile screen is set to the picture of dog two in the blue hat. If you go through all of the hat variables and none of them were true, then you just set the picture to the dog. In other words, if pet2 was true, but all four hat variables were false, then you just use the picture of the dog two with no hat. 
-#### Profile Screen Opening 
+
 When the profile screen opens, the three functions described above are called (setBackground, setToys, setPic) to set up all of the pictures. Speak is also handled in this block, as there is only one trick in the shop. The speak button on the profile screen is not visible, but if the speak variable becomes true, it is made visible. 
 
 
